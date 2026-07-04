@@ -35,7 +35,7 @@ export function Hero() {
       <span className="hero-plane hero-plane-b" aria-hidden="true" />
 
       <Reveal className="container hero-content">
-        <p className="eyebrow hero-eyebrow">Projetos arquitetônicos</p>
+        <p className="eyebrow hero-eyebrow">Projetos arquitetônicos e interiores</p>
         <h1 id="hero-title">Arquitetura inteligente transforma ambientes em experiências únicas</h1>
         <p className="hero-copy">
           Desenvolvemos projetos atemporais e personalizados, que unem funcionalidade, estética e identidade para criar
