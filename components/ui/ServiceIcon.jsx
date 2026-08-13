@@ -54,6 +54,16 @@ const icons = {
       <path d="M10 13h6" />
       <path d="M10 17h6" />
     </>
+  ),
+  visualization3d: (
+    <>
+      <path d="m12 3 7 4v8l-7 4-7-4V7Z" />
+      <path d="M12 3v8" />
+      <path d="m5 7 7 4 7-4" />
+      <path d="m5 15 7-4 7 4" />
+      <path d="M9 21h6" />
+      <path d="M12 19v2" />
+    </>
   )
 };
 

@@ -62,7 +62,7 @@ export const services = [
       "Supervisão técnica para acompanhar o andamento da obra e orientar a execução conforme as soluções previstas em projeto."
   },
   {
-    icon: "regularization",
+    icon: "visualization3d",
     title: "Imagens 3D e Visualização",
     description:
       "Representações visuais que ajudam a compreender melhor o projeto, visualizar possibilidades e tomar decisões com mais segurança antes da execução."

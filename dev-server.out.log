@@ -7,63 +7,15 @@
    - Network:      http://0.0.0.0:3001
 
  ✓ Starting...
- ✓ Ready in 2.9s
+ ✓ Ready in 2.7s
  ○ Compiling / ...
- ✓ Compiled / in 3.5s (1437 modules)
- GET / 200 in 4223ms
+ ✓ Compiled / in 4.7s (1439 modules)
+ GET / 200 in 5572ms
+ GET / 200 in 869ms
  ○ Compiling /_not-found ...
- GET / 200 in 1651ms
- ✓ Compiled /_not-found in 1400ms (1442 modules)
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 1977ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 1949ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 1955ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 1964ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 1971ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 423ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 421ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 381ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 427ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 131ms
- GET / 200 in 1192ms
- ✓ Compiled in 810ms (1434 modules)
- GET / 200 in 283ms
- ✓ Compiled in 372ms (664 modules)
- ✓ Compiled in 442ms (664 modules)
- GET / 200 in 476ms
- GET / 200 in 101ms
- ✓ Compiled in 744ms (1434 modules)
- GET / 200 in 229ms
- GET / 200 in 482ms
- GET / 200 in 825ms
- ○ Compiling /_not-found ...
- ✓ Compiled /_not-found in 1622ms (1425 modules)
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 2428ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 2436ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 2440ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 2389ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 2448ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 472ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 482ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 488ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 493ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 495ms
- GET / 200 in 1230ms
- ✓ Compiled in 226ms (668 modules)
- ○ Compiling /_error ...
- ✓ Compiled /_error in 8.6s (1777 modules)
- GET / 500 in 9694ms
- ✓ Compiled in 730ms (1791 modules)
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 127ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 130ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 240ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 235ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 238ms
- GET / 200 in 1095ms
- GET / 200 in 262ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 179ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 181ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 183ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 183ms
- GET / 200 in 443ms
- GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 95ms
-[?25h
+ ✓ Compiled /_not-found in 932ms (1444 modules)
+ GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Paz%20das%20Palmeiras/Resid%C3%83%C2%AAncia-Paz-das-Palmeiras-01.jpg 404 in 1600ms
+ GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Highgarden/Resid%C3%83%C2%AAncia-Highgarden-01.jpg 404 in 1554ms
+ GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20%C3%83%C2%81urea/Resid%C3%83%C2%AAncia-%C3%83%C2%81urea-01.jpg 404 in 1592ms
+ GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20Luz%20Mineral/Resid%C3%83%C2%AAncia-Luz%20Mineral-01.jpg 404 in 1599ms
+ GET /assets/images/portifolio-card/Resid%C3%83%C2%AAncia%20V%C3%83%C2%A9rtice%20Nativo/Resid%C3%83%C2%AAncia-V%C3%83%C2%A9rtice%20Nativo-01.jpg 404 in 1606ms
