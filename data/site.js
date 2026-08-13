@@ -33,7 +33,7 @@ export const services = [
   },
   {
     icon: "lighting",
-    title: "Projeto de Iluminação",
+    title: "Iluminação e Ambientação",
     description:
       "Iluminação técnica e decorativa pensada para valorizar volumes, materiais, sensações e detalhes importantes de cada ambiente."
   },
@@ -45,7 +45,7 @@ export const services = [
   },
   {
     icon: "ceiling",
-    title: "Projeto de Forro de Gesso",
+    title: "Soluções para Forros e Rebaixos",
     description:
       "Forros modernos com sancas, recortes, rebaixos e soluções integradas à iluminação, valorizando a estética e a composição dos ambientes."
   },
@@ -63,9 +63,9 @@ export const services = [
   },
   {
     icon: "regularization",
-    title: "Regularização de Imóveis e Áreas",
+    title: "Imagens 3D e Visualização",
     description:
-      "Orientação e desenvolvimento de documentação técnica para regularização de imóveis, desmembramento e unificação de áreas."
+      "Representações visuais que ajudam a compreender melhor o projeto, visualizar possibilidades e tomar decisões com mais segurança antes da execução."
   }
 ];
 
