@@ -11,7 +11,7 @@ export const metadata = {
 };
 
 const links = [
-  { title: "Comece seu projeto com segurança", label: "WhatsApp", href: createWhatsAppLink(), Icon: WhatsAppIcon, image: "/assets/images/bio-whatsapp-fachada-182.png" },
+  { title: "Fale com o arquiteto", label: "WhatsApp", href: createWhatsAppLink(), Icon: WhatsAppIcon, image: "/assets/images/bio-whatsapp-fachada-182.png" },
   { title: "Conheça nosso trabalho", label: "Site e portfólio", href: "/", Icon: Globe, image: "/assets/images/hero-paulo-fonseca-02.png" },
   { title: "Acompanhe o escritório", label: "Instagram", href: INSTAGRAM_URL, Icon: Instagram, image: "/assets/images/bio-instagram-piscina.png" }
 ];
