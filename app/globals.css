@@ -389,15 +389,15 @@ button {
 }
 
 .hero-bg-one {
-  background-image: url("/assets/images/hero-paulo-fonseca-02.png");
+  background-image: url("/assets/images/hero-paulo-fonseca-02.webp");
 }
 
 .hero-bg-two {
-  background-image: url("/assets/images/hero-paulo-fonseca-03.png");
+  background-image: url("/assets/images/hero-paulo-fonseca-03.webp");
 }
 
 .hero-bg-three {
-  background-image: url("/assets/images/hero-paulo-fonseca.png");
+  background-image: url("/assets/images/hero-paulo-fonseca.webp");
 }
 
 .hero::before {

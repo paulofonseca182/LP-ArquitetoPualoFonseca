@@ -40,9 +40,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="pt-BR">
       <head>
-        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca-02.png" />
-        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca-03.png" />
-        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca.png" />
+        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca-02.webp" />
+        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca-03.webp" />
+        <link rel="preload" as="image" href="/assets/images/hero-paulo-fonseca.webp" />
         <link rel="preload" as="font" href="/assets/fonts/tall-films.ttf" type="font/ttf" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

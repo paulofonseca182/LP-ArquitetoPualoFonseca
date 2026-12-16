@@ -11,9 +11,9 @@ export const metadata = {
 };
 
 const links = [
-  { title: "Fale com o arquiteto", label: "WhatsApp", href: createWhatsAppLink(), Icon: WhatsAppIcon, image: "/assets/images/bio-whatsapp-fachada-182.png" },
-  { title: "Conheça nosso trabalho", label: "Site e portfólio", href: "/", Icon: Globe, image: "/assets/images/hero-paulo-fonseca-02.png" },
-  { title: "Acompanhe o escritório", label: "Instagram", href: INSTAGRAM_URL, Icon: Instagram, image: "/assets/images/bio-instagram-piscina.png" }
+  { title: "Fale com o arquiteto", label: "WhatsApp", href: createWhatsAppLink(), Icon: WhatsAppIcon, image: "/assets/images/bio-whatsapp-fachada-182.webp" },
+  { title: "Conheça nosso trabalho", label: "Site e portfólio", href: "/", Icon: Globe, image: "/assets/images/hero-paulo-fonseca-02.webp" },
+  { title: "Acompanhe o escritório", label: "Instagram", href: INSTAGRAM_URL, Icon: Instagram, image: "/assets/images/bio-instagram-piscina.webp" }
 ];
 const address = "Rua Rio de Janeiro, 10, Centro, Dores do Indaiá - MG";
 const mapsQuery = encodeURIComponent(address);
@@ -25,7 +25,7 @@ export default function BioPage() {
         <header className={styles.intro}>
           <div className={styles.portrait}>
             <div className={styles.portraitCrop}>
-              <img src="/assets/images/paulo-bio-perfil.png" alt="Paulo Fonseca, responsável pelo escritório" width="320" height="320" fetchPriority="high" />
+              <img src="/assets/images/paulo-bio-perfil.webp" alt="Paulo Fonseca, responsável pelo escritório" width="320" height="320" fetchPriority="high" />
             </div>
           </div>
           <div className={styles.introText}>

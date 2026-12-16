@@ -1,7 +1,7 @@
 export const WHATSAPP_NUMBER = "5537999061018";
 export const INSTAGRAM_URL = "https://www.instagram.com/arquitetopaulofonseca/";
 export const DEFAULT_WHATSAPP_MESSAGE =
-  "Olá, Paulo. Vim pelo site e gostaria de conversar sobre um projeto residencial.";
+  "Olá, Paulo. Vim pelo site e gostaria de conversar sobre um projeto.";
 
 export const navLinks = [
   { href: "#hero", label: "Início" },
@@ -13,9 +13,9 @@ export const navLinks = [
 ];
 
 export const heroSlides = [
-  "/assets/images/hero-paulo-fonseca-02.png",
-  "/assets/images/hero-paulo-fonseca-03.png",
-  "/assets/images/hero-paulo-fonseca.png"
+  "/assets/images/hero-paulo-fonseca-02.webp",
+  "/assets/images/hero-paulo-fonseca-03.webp",
+  "/assets/images/hero-paulo-fonseca.webp"
 ];
 
 export const services = [
