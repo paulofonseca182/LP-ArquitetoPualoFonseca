@@ -1,5 +1,4 @@
 import "./globals.css";
-import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 
 export const metadata = {
   metadataBase: new URL("https://www.arquitetopaulofonseca.com.br"),
@@ -48,7 +47,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Marcellus&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Marcellus&family=Montserrat:wght@300;400&display=swap"
           rel="stylesheet"
         />
       </head>
@@ -57,7 +56,6 @@ export default function RootLayout({ children }) {
           Ir para o conteúdo
         </a>
         {children}
-        <FloatingWhatsApp />
       </body>
     </html>
   );
