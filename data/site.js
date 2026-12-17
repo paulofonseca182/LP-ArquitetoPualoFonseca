@@ -15,7 +15,8 @@ export const navLinks = [
 export const heroSlides = [
   "/assets/images/hero-paulo-fonseca-02.webp",
   "/assets/images/hero-paulo-fonseca-03.webp",
-  "/assets/images/hero-paulo-fonseca.webp"
+  "/assets/images/hero-paulo-fonseca.webp",
+  "/assets/images/portifolio/residencia-alabastro/03.webp"
 ];
 
 export const services = [

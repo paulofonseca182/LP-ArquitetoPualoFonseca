@@ -22,10 +22,14 @@ export function Hero() {
 
   return (
     <section className="hero section-dark" id="hero" aria-labelledby="hero-title">
-      {heroSlides.map((_, index) => (
+      {heroSlides.map((image, index) => (
         <span
-          key={index}
-          className={`hero-bg hero-bg-${["one", "two", "three"][index]}${activeSlide === index ? " is-active" : ""}`}
+          key={image}
+          className={`hero-bg${activeSlide === index ? " is-active" : ""}`}
+          style={{
+            backgroundImage: `url("${image}")`,
+            ...(image.includes("residencia-alabastro") ? { backgroundPosition: "center 20%" } : {})
+          }}
           aria-hidden="true"
         />
       ))}
