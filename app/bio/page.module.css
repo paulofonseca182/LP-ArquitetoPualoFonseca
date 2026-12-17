@@ -76,7 +76,12 @@
 .intro .portrait { width: 100%; height: auto; padding: 5px; border: 1px solid #b99768; border-radius: 13px; margin: 0; }
 .portraitCrop { border-radius: 0; overflow: visible; }
 .portrait img { width: 100%; height: auto; object-fit: contain; transform: none; border-radius: 8px; }
-.introText { min-width: 0; }
+.introText { min-width: 0; text-align: center; align-self: stretch; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.brandHeading { width: fit-content; max-width: 100%; margin-inline: auto; text-align: center; }
+.brandHeading h1 { text-align: center; }
+.brandHeading h1 span { width: 100%; text-align: center; padding-left: 0.1em; }
+.brandLogo { display: block; width: 100px; height: auto; object-fit: contain; margin: 0 auto 10px; }
+@media (max-width: 480px) { .brandLogo { width: 70px; margin-bottom: 6px; } }
 .introText .lead { margin-top: 36px; }
 @media (max-width: 480px) {
   .intro { gap: 14px; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }

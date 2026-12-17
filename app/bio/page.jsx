@@ -29,7 +29,10 @@ export default function BioPage() {
             </div>
           </div>
           <div className={styles.introText}>
+          <div className={styles.brandHeading}>
+          <img className={styles.brandLogo} src="/assets/images/marca-paulo-fonseca.png" alt="Símbolo do escritório Paulo Fonseca" width="100" height="60" />
           <h1>Paulo Fonseca<span>Arquitetura e Urbanismo</span></h1>
+          </div>
           <p className={styles.lead}>Arquitetura com identidade</p>
           <p className={styles.specialties}>Residenciais · Comerciais · Interiores</p>
           </div>

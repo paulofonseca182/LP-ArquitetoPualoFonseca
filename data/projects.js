@@ -1,10 +1,10 @@
 const imageRoot = "/assets/images/portifolio/";
 const cardRoot = "/assets/images/portifolio-card/";
 
-function image(src, alt) {
+function image(src, alt, cardExtension = ".jpg") {
   return {
     src: `${imageRoot}${src}`,
-    cardSrc: `${cardRoot}${src.replace(/\.(png|jpe?g|webp)$/i, ".jpg")}`,
+    cardSrc: `${cardRoot}${src.replace(/\.(png|jpe?g|webp)$/i, cardExtension)}`,
     alt
   };
 }
@@ -20,6 +20,19 @@ export const projectFilters = [
 ];
 
 export const projects = [
+  {
+    title: "Residência Alabastro",
+    category: "Arquitetônico",
+    filters: ["residenciais", "fachadas", "3d"],
+    description:
+      "Com inspiração clássica e leitura contemporânea, a residência combina coberturas marcantes, pórtico de entrada e paisagismo de linhas verticais em uma composição equilibrada. A paleta clara, os detalhes em preto e a iluminação quente valorizam a arquitetura e transformam a chegada em um gesto de elegância.",
+    images: [
+      image("residencia-alabastro/01.webp", "Residência Alabastro: fachada com pórtico de entrada, garagem e paisagismo.", ".webp"),
+      image("residencia-alabastro/02.webp", "Residência Alabastro: fachada externa com portão e jardins verticais.", ".webp"),
+      image("residencia-alabastro/03.webp", "Residência Alabastro: vista frontal da entrada com colunas e iluminação quente.", ".webp"),
+      image("residencia-alabastro/04.webp", "Residência Alabastro: vista frontal do muro, acesso e cobertura.", ".webp")
+    ]
+  },
   {
     title: "Residência Luz Mineral",
     category: "Arquitetônico",
