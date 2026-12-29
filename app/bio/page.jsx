@@ -3,6 +3,7 @@ import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { createWhatsAppLink } from "@/lib/whatsapp";
 import { INSTAGRAM_URL } from "@/data/site";
 import styles from "./page.module.css";
+import { InstagramAppLink } from "@/components/ui/InstagramAppLink";
 
 export const metadata = {
   title: "Paulo Fonseca Arquitetura e Urbanismo",
@@ -39,14 +40,17 @@ export default function BioPage() {
         </header>
 
         <nav className={styles.links} aria-label="Links do escritório">
-          {links.map(({ href, title, label, Icon, image }, index) => (
-            <a className={`${styles.link} ${index === 0 ? styles.primary : ""}`} href={href} key={label} target={href.startsWith("https") ? "_blank" : undefined} rel={href.startsWith("https") ? "noopener noreferrer" : undefined}>
+          {links.map(({ href, title, label, Icon, image }, index) => {
+            const Link = label === "Instagram" ? InstagramAppLink : "a";
+            return (
+            <Link className={`${styles.link} ${index === 0 ? styles.primary : ""}`} href={href} key={label} target={href.startsWith("https") ? "_blank" : undefined} rel={href.startsWith("https") ? "noopener noreferrer" : undefined}>
               <img src={image} alt="" width="700" height="180" />
               <span className={styles.icon}><Icon aria-hidden="true" /></span>
               <span className={styles.linkText}><small>{label}</small><strong>{title}</strong></span>
               <ArrowUpRight className={styles.arrow} aria-hidden="true" />
-            </a>
-          ))}
+            </Link>
+            );
+          })}
         </nav>
 
         <section id="escritorio" className={styles.section} aria-labelledby="escritorio-title">

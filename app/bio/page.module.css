@@ -85,7 +85,7 @@
 .introText .lead { margin-top: 36px; }
 @media (max-width: 480px) {
   .intro { gap: 14px; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
-  .introText h1 { font-size: 22px; }
+  .introText h1 { font-size: 16px; white-space: nowrap; overflow-wrap: normal; }
   .introText h1 span { font-size: 10px; line-height: 1.5; }
   .introText .lead { font-size: 14px; margin-top: 26px; }
   .introText .specialties { font-size: 10px; line-height: 1.5; }
